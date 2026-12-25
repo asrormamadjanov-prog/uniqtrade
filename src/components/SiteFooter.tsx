@@ -9,7 +9,7 @@ export function SiteFooter({ lang }: { lang: Lang }) {
     <footer className="site-footer">
       <div className="footer-grid">
         <div>
-          <Link href={ru ? "/ru" : "/"} className="footer-brand"><Image src="/logo-footer.png" alt="UNIQ" width={44} height={60}/></Link>
+          <Link href={ru ? "/ru" : "/"} className="footer-brand"><Image src="/logo-footer.png" alt="UNIQ" width={44} height={60} /></Link>
           <p>{ru ? "Поставка запасных частей и компонентов для промышленного оборудования." : "Industrial spare parts sourcing and supply for demanding applications."}</p>
         </div>
         <div className="footer-links">
@@ -21,9 +21,9 @@ export function SiteFooter({ lang }: { lang: Lang }) {
           <Link href={ru ? "/ru/contact" : "/contact"}>{ru ? "Запрос предложения" : "Request a Quote"}</Link>
         </div>
         <div className="footer-contact">
-          <a href={`mailto:${company.email}`}><Mail size={15}/>{company.email}</a>
-          <a href={`tel:${company.phoneHref}`}><Phone size={15}/>{company.phoneDisplay}</a>
-          <span><MapPin size={15}/><span>{company.address[0]}<br/>{company.address[1]}<br/>{company.address[2]}</span></span>
+          <span><Mail size={15} />{company.email}</span>
+          <span><Phone size={15} />{company.phoneDisplay}</span>
+          <span><MapPin size={15} /><span>{company.address[0]}<br />{company.address[1]}<br />{company.address[2]}</span></span>
         </div>
       </div>
       <div className="footer-bottom">
