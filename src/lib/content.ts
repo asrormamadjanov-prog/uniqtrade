@@ -71,7 +71,7 @@ export const content = {
     ],
     industries: [
       ["Oil & Gas", "Spare parts and components for production, processing, transportation and related facilities.", images.refinery],
-      ["Chemical", "Supply support for process equipment, production facilities and chemical plants.", images.electrical],
+      ["Chemical", "Supply support for process equipment, production facilities and chemical plants.", images.chemical],
       ["Mining & Metallurgy", "Components for heavy machinery, processing equipment and metallurgical operations.", images.mining],
       ["Industrial & Power", "Procurement support for industrial plants, utilities and power-related equipment.", images.power],
     ],
@@ -150,7 +150,7 @@ export const content = {
     ],
     industries: [
       ["Нефтегазовая отрасль", "Запасные части и компоненты для добывающих, перерабатывающих, транспортных и других объектов.", images.refinery],
-      ["Химическая промышленность", "Поставки для технологического оборудования, производственных линий и химических предприятий.", images.electrical],
+      ["Химическая промышленность", "Поставки для технологического оборудования, производственных линий и химических предприятий.", images.chemical],
       ["Горнодобывающая и металлургическая отрасли", "Компоненты для тяжёлой техники, обогатительного оборудования и металлургических производств.", images.mining],
       ["Промышленность и энергетика", "Закупочная поддержка для промышленных предприятий, инженерных систем и энергетического оборудования.", images.power],
     ],
