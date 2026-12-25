@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, BadgeCheck, Boxes, Cable, ChevronRight, CircleDot, Cog, Factory, Globe2, PackageCheck, Search, ShieldCheck, Truck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BadgeCheck, ChevronRight, Cog, Search, ShieldCheck, Truck } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { content, images } from "@/lib/content";
