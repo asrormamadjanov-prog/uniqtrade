@@ -110,7 +110,7 @@ export default function Home() {
       </section>
 
       <section className="ph-quote">
-        <div className="ph-quote-image"><Image src={images.compressor} alt="Industrial compressor installation" fill sizes="100vw" /></div><div className="ph-quote-overlay" />
+        <div className="ph-quote-image"><Image src={images.quote} alt="Industrial process pipework and plant equipment" fill sizes="100vw" /></div><div className="ph-quote-overlay" />
         <div className="ph-container ph-quote-content"><p className="ph-overline">06 / START A CONVERSATION</p><h2>Have a part number?<br /><em>Let's find the right source.</em></h2><p>Send us your equipment model, OEM reference, drawing or specification. Our team will review the requirement and advise on the next steps.</p><Link href="/contact" className="ph-button ph-button-accent">Submit an RFQ <ArrowUpRight size={17} /></Link></div>
       </section>
     </main>
