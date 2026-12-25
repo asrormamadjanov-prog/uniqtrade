@@ -126,7 +126,7 @@ export default function RuHome() {
         </section>
 
         <section className="ph-quote">
-          <div className="ph-quote-image"><Image src={images.compressor} alt="Промышленная компрессорная установка" fill sizes="100vw" /></div><div className="ph-quote-overlay" />
+          <div className="ph-quote-image"><Image src={images.quote} alt="Промышленная трубопроводная система и технологическое оборудование" fill sizes="100vw" /></div><div className="ph-quote-overlay" />
           <div className="ph-container ph-quote-content"><p className="ph-overline">06 / НАЧАТЬ ОБСУЖДЕНИЕ</p><h2>Есть артикул или модель?<br /><em>Найдём подходящий источник.</em></h2><p>Направьте модель оборудования, OEM-артикул, чертёж или спецификацию. Мы изучим запрос и сообщим о следующих шагах.</p><Link href="/ru/contact" className="ph-button ph-button-accent">Запросить предложение <ArrowUpRight size={17} /></Link></div>
         </section>
       </main>
