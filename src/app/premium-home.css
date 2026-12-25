@@ -80,3 +80,14 @@
 @media(max-width:900px){.ph-cap-grid{grid-template-columns:1fr;gap:45px}.ph-cap-sticky{max-width:650px}.ph-steps{grid-template-columns:repeat(3,1fr);row-gap:20px}.ph-step:nth-child(3){border-right:0}.ph-step:nth-child(4),.ph-step:nth-child(5){border-top:1px solid #435052;padding-top:24px}}
 @media(max-width:700px){.ph-container{width:calc(100% - 36px)}.ph-hero{min-height:700px}.ph-hero-inner{padding:90px 0 35px}.ph-hero h1{font-size:clamp(55px,13vw,76px);margin-top:30px}.ph-hero-lead{font-size:16px}.ph-hero-foot{margin-top:70px;gap:15px;flex-direction:column}.ph-intro,.ph-products,.ph-industries,.ph-capabilities,.ph-process{padding:78px 0}.ph-intro-grid{grid-template-columns:1fr;gap:28px}.ph-section-index{display:none}.ph-intro h2,.ph-section-head h2,.ph-cap-sticky h2{font-size:46px}.ph-body-large{font-size:17px}.ph-section-head{display:block;margin-bottom:30px}.ph-head-aside,.ph-head-description{margin-top:22px}.ph-product-grid{grid-template-columns:1fr}.ph-product-image{height:230px}.ph-industry-grid{grid-template-columns:1fr}.ph-industry-card{min-height:340px}.ph-cap-item{grid-template-columns:25px 42px 1fr 16px;gap:12px;padding:22px 0}.ph-cap-icon{width:40px;height:40px}.ph-cap-item h3{font-size:21px}.ph-steps{grid-template-columns:1fr;border-bottom:0}.ph-step,.ph-step:nth-child(3),.ph-step:nth-child(4),.ph-step:nth-child(5){min-height:0;border-right:0;border-bottom:1px solid #435052;border-top:0;margin:0;padding:22px 0}.ph-step h3{margin:13px 0 7px}.ph-quote{min-height:540px}.ph-quote-content{padding:75px 0}.ph-quote h2{font-size:51px}}
 @media(prefers-reduced-motion:reduce){.ph-product-card,.ph-product-image img,.ph-industry-card>img,.ph-button{transition:none}}
+
+/* RFQ preview states */
+.field-help{display:block;color:#687477;font-size:11px;line-height:1.55;margin-top:2px}
+.request-preview{display:grid;gap:10px;margin:18px 0 0}
+.request-preview>div{display:grid;grid-template-columns:minmax(110px,.35fr) 1fr;gap:14px;padding-top:9px;border-top:1px solid #e2e5e2}
+.request-preview dt{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#687477}
+.request-preview dd{margin:0;font-size:13px;line-height:1.55;color:#263234;overflow-wrap:anywhere;white-space:pre-wrap}
+.preview-reset{margin-top:16px;padding:10px 14px;border:1px solid #b9c2be;background:transparent;color:#263234;font-size:11px;font-weight:700;cursor:pointer}
+.preview-reset:hover{border-color:#8f6039;color:#8f6039}
+.form-note>strong{display:block;color:#263234;margin-bottom:8px}
+.form-note>p{margin:0;line-height:1.6}
